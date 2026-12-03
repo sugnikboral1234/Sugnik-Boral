@@ -7,7 +7,7 @@
 📞 8910912179  
 🔗 LinkedIn: www.linkedin.com/in/sugnikboral
 
---
+----
 
 ## 🎯 Career Objective
 
