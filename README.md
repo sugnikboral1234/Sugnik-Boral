@@ -5,7 +5,7 @@
 📍 Kolkata, West Bengal, India – 700005  
 📧 [sugnikboral1234@gmail.com](mailto:sugnikboral1234@gmail.com)  
 📞 8910912179  
-🔗 LinkedIn: [Connect with me](#)
+🔗 LinkedIn: www.linkedin.com/in/sugnikboral
 
 ---
 
